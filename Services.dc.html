@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Services — QuantiSearch</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F8F6F8;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+a:hover{color:inherit;opacity:0.78}
+@media (max-width: 760px){.qs-rings{display:none}}
+</style>
+</helmet>
+
+<div style="font-family: 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif; color: #3D2A42; background: #F8F6F8; min-height: 100%;">
+
+<!-- ============ NAV STRIP ============ -->
+<div id="top" style="background: #FFFFFF; border-bottom: 1px solid #E8E0EA;">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px);">
+    <nav aria-label="Primary" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; padding: 22px 0;">
+      <a href="Main.dc.html" aria-label="QuantiSearch home" style="display: flex;">
+        <img src="./assets/0c8bb8d179f5d6b389a5eb648ea7d2ed.png" alt="QuantiSearch — Research Refined" style="height: 48px; width: auto;">
+      </a>
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 36px; font-size: 15px; color: #3D2A42;">
+        <a href="Services.dc.html" aria-current="page" style="padding: 12px 0; font-weight: 500; color: #2A1230; box-shadow: inset 0 -1px 0 #2A1230;">Services</a>
+        <a href="About.dc.html" style="padding: 12px 0;">About</a>
+        <a href="Main.dc.html" style="padding: 12px 0;">Approach</a>
+        <a href="Main.dc.html" style="padding: 12px 0;">Team</a>
+        <a href="#contact" style="padding: 12px 0;">Contact</a>
+        <a href="#contact" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; background: #2A1230; border-radius: 3px; color: #FFFFFF; font-weight: 500;">Discuss your study</a>
+      </div>
+    </nav>
+  </div>
+</div>
+
+<!-- ============ PAGE HEADER (Banner 2) ============ -->
+<section style="background: #F8F6F8; padding: clamp(80px, 9vw, 120px) 0 clamp(72px, 8vw, 104px);">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); display: flex; flex-direction: column;">
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 56px 96px;">
+      <div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column;">
+        <div style="display: flex; align-items: center; gap: 16px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #6A3A74;">
+          <span style="display: block; width: 36px; height: 1px; background: #6A3A74;"></span>
+          <span>Services</span>
+        </div>
+        <h1 style="margin: 28px 0 0; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: clamp(52px, 6.2vw, 88px); line-height: 0.98; letter-spacing: -0.012em; color: #2A1230; text-wrap: balance;">Wherever your study is <em style="font-style: italic; font-weight: 500; color: #6A3A74;">stuck.</em></h1>
+        <p style="margin: 32px 0 0; max-width: 480px; font-size: 19px; line-height: 1.62; color: #5E4D63; text-wrap: pretty;">You can bring us in at any stage: <br>the question, the protocol, the dataset or the draft. <br>We take it from there.</p>
+      </div>
+      <figure style="flex: 1 1 480px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 16px;">
+        <img src="./assets/f932f792671649bccf2a4074c3de402e.webp" alt="Retinal blood vessels around the optic disc, toned in plum" style="width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 2px;">
+        <sc-if value="{{showCaptions}}" hint-placeholder-val="{{ true }}">
+          <figcaption style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.04em; color: #6B5A70;">Fig. 1 — Retinal vessels at the optic disc</figcaption>
+        </sc-if>
+      </figure>
+    </div>
+
+    <nav aria-label="Services on this page" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr)); column-gap: 32px; margin-top: 88px; border-bottom: 1px solid #DCCFE0;">
+      <a href="#study-design" style="display: flex; align-items: center; gap: 18px; min-height: 72px; border-top: 1px solid #DCCFE0;">
+        <span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #6A3A74;">01</span>
+        <span style="flex: 1; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.15; color: #2A1230;">Study Design &amp; Protocols</span>
+        <span aria-hidden="true" style="color: #6A3A74;">↓</span>
+      </a>
+      <a href="#biostatistics" style="display: flex; align-items: center; gap: 18px; min-height: 72px; border-top: 1px solid #DCCFE0;">
+        <span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #6A3A74;">02</span>
+        <span style="flex: 1; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.15; color: #2A1230;">Biostatistics &amp; Data Management</span>
+        <span aria-hidden="true" style="color: #6A3A74;">↓</span>
+      </a>
+      <a href="#writing" style="display: flex; align-items: center; gap: 18px; min-height: 72px; border-top: 1px solid #DCCFE0;">
+        <span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #6A3A74;">03</span>
+        <span style="flex: 1; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.15; color: #2A1230;">Medical Writing &amp; Publication</span>
+        <span aria-hidden="true" style="color: #6A3A74;">↓</span>
+      </a>
+      <a href="#reviews" style="display: flex; align-items: center; gap: 18px; min-height: 72px; border-top: 1px solid #DCCFE0;">
+        <span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #6A3A74;">04</span>
+        <span style="flex: 1; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.15; color: #2A1230;">Systematic Reviews &amp; Meta-Analyses</span>
+        <span aria-hidden="true" style="color: #6A3A74;">↓</span>
+      </a>
+      <a href="#registration" style="display: flex; align-items: center; gap: 18px; min-height: 72px; border-top: 1px solid #DCCFE0;">
+        <span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #6A3A74;">05</span>
+        <span style="flex: 1; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.15; color: #2A1230;">Registration &amp; Ethics</span>
+        <span aria-hidden="true" style="color: #6A3A74;">↓</span>
+      </a>
+      <a href="#dissertations" style="display: flex; align-items: center; gap: 18px; min-height: 72px; border-top: 1px solid #DCCFE0;">
+        <span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #6A3A74;">06</span>
+        <span style="flex: 1; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.15; color: #2A1230;">Dissertations &amp; Thesis Support</span>
+        <span aria-hidden="true" style="color: #6A3A74;">↓</span>
+      </a>
+    </nav>
+  </div>
+</section>
+
+<!-- ============ 01 STUDY DESIGN ============ -->
+<section id="study-design" style="background: #FFFFFF; padding: clamp(80px, 9vw, 120px) 0;">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); display: flex; flex-wrap: wrap; flex-direction: row; align-items: center; gap: 56px 96px;">
+    <div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column;">
+      <div style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #6A3A74;">01 / 06</div>
+      <h2 style="margin: 20px 0 0; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: clamp(38px, 4vw, 54px); line-height: 1.04; letter-spacing: -0.01em; color: #2A1230; text-wrap: balance;">Study Design &amp; Protocols</h2>
+      <p style="margin: 22px 0 0; max-width: 540px; font-size: 18px; line-height: 1.65; color: #5E4D63; text-wrap: pretty;">We sharpen the research question, choose a design that fits it and justify the sample size. We write protocols for trials, observational studies and pilots.</p>
+      <div style="margin-top: 36px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #6A3A74;">What's included</div>
+      <ul style="list-style: none; margin: 14px 0 0; padding: 0; border-top: 1px solid #E8E0EA;">
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Framing the research question and objectives</li>
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Choosing the design: randomised trial, cohort, case–control, cross-sectional or pilot</li>
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Sample size and power calculation</li>
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Outcomes, variables and the data collection plan</li>
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">A full protocol, written with international guidelines</li>
+      </ul>
+      <div style="margin-top: 32px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #6A3A74;">What you receive</div>
+      <p style="margin: 12px 0 0; max-width: 540px; font-size: 17px; line-height: 1.6; color: #3D2A42;">A protocol ready for ethics review, with the sample size justified and the data collection plan in place.</p>
+      <a href="#contact" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; min-height: 48px; margin-top: 24px; font-size: 15px; font-weight: 500; color: #6A3A74; border-bottom: 1px solid #6A3A74;">Discuss this service <span aria-hidden="true">→</span></a>
+    </div>
+    <div style="flex: 1 1 480px; min-width: 0;">
+      <img src="./assets/c08dd4278984903c8e0a85e3dabff83c.webp" alt="A pen resting on an annotated research printout" style="width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 2px;">
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 BIOSTATISTICS ============ -->
+<section id="biostatistics" style="background: #F8F6F8; padding: clamp(80px, 9vw, 120px) 0;">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); display: flex; flex-wrap: wrap; flex-direction: row-reverse; align-items: center; gap: 56px 96px;">
+    <div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column;">
+      <div style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #6A3A74;">02 / 06</div>
+      <h2 style="margin: 20px 0 0; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: clamp(38px, 4vw, 54px); line-height: 1.04; letter-spacing: -0.01em; color: #2A1230; text-wrap: balance;">Biostatistics &amp; Data Management</h2>
+      <p style="margin: 22px 0 0; max-width: 540px; font-size: 18px; line-height: 1.65; color: #5E4D63; text-wrap: pretty;">We build the data collection tools, then clean, analyse and interpret the data. Results are presented the way reviewers expect to read them.</p>
+      <div style="margin-top: 36px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #6A3A74;">What's included</div>
+      <ul style="list-style: none; margin: 14px 0 0; padding: 0; border-top: 1px solid #E8E0EA;">
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Case record forms and data dictionaries</li>
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Data entry checks and cleaning</li>
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">A statistical analysis plan, agreed before analysis begins</li>
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Descriptive, inferential and regression analyses</li>
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Interpretation written for your results section</li>
+      </ul>
+      <div style="margin-top: 32px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #6A3A74;">What you receive</div>
+      <p style="margin: 12px 0 0; max-width: 540px; font-size: 17px; line-height: 1.6; color: #3D2A42;">A cleaned dataset, publication-ready tables and figures, and a written summary of what the results show.</p>
+      <a href="#contact" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; min-height: 48px; margin-top: 24px; font-size: 15px; font-weight: 500; color: #6A3A74; border-bottom: 1px solid #6A3A74;">Discuss this service <span aria-hidden="true">→</span></a>
+    </div>
+    <div style="flex: 1 1 480px; min-width: 0;">
+      <img src="./assets/715556df2939934b5aa5d289bf7e50a2.webp" alt="An analyst reviewing charts on a wall of data screens" style="width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 2px;">
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 WRITING ============ -->
+<section id="writing" style="background: #FFFFFF; padding: clamp(80px, 9vw, 120px) 0;">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); display: flex; flex-wrap: wrap; flex-direction: row; align-items: center; gap: 56px 96px;">
+    <div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column;">
+      <div style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #6A3A74;">03 / 06</div>
+      <h2 style="margin: 20px 0 0; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: clamp(38px, 4vw, 54px); line-height: 1.04; letter-spacing: -0.01em; color: #2A1230; text-wrap: balance;">Medical Writing &amp; Publication</h2>
+      <p style="margin: 22px 0 0; max-width: 540px; font-size: 18px; line-height: 1.65; color: #5E4D63; text-wrap: pretty;">We draft and edit manuscripts, format them to your target journal's guidelines and see them through submission.</p>
+      <div style="margin-top: 36px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #6A3A74;">What's included</div>
+      <ul style="list-style: none; margin: 14px 0 0; padding: 0; border-top: 1px solid #E8E0EA;">
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Original articles, case reports, reviews and short communications</li>
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Journal selection by scope, indexing and audience</li>
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Formatting to author guidelines and the right reporting checklist <br>(CONSORT, STROBE, PRISMA)</li>
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Scientific and language editing</li>
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Cover letter and submission</li>
+      </ul>
+      <div style="margin-top: 32px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #6A3A74;">What you receive</div>
+      <p style="margin: 12px 0 0; max-width: 540px; font-size: 17px; line-height: 1.6; color: #3D2A42;">A submission-ready manuscript and cover letter, formatted for the journal you've chosen.</p>
+      <a href="#contact" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; min-height: 48px; margin-top: 24px; font-size: 15px; font-weight: 500; color: #6A3A74; border-bottom: 1px solid #6A3A74;">Discuss this service <span aria-hidden="true">→</span></a>
+    </div>
+    <div style="flex: 1 1 480px; min-width: 0;">
+      <img src="./assets/0210c50d8c81c77868c59820c445ba84.webp" alt="Printed journal articles spread across a desk" style="width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 2px;">
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 REVIEWS ============ -->
+<section id="reviews" style="background: #F8F6F8; padding: clamp(80px, 9vw, 120px) 0;">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); display: flex; flex-wrap: wrap; flex-direction: row-reverse; align-items: center; gap: 56px 96px;">
+    <div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column;">
+      <div style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #6A3A74;">04 / 06</div>
+      <h2 style="margin: 20px 0 0; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: clamp(38px, 4vw, 54px); line-height: 1.04; letter-spacing: -0.01em; color: #2A1230; text-wrap: balance;">Systematic Reviews &amp; Meta-Analyses</h2>
+      <p style="margin: 22px 0 0; max-width: 540px; font-size: 18px; line-height: 1.65; color: #5E4D63; text-wrap: pretty;">We handle the search strategy, screening, risk-of-bias assessment and pooled analysis, all reported to PRISMA.</p>
+      <div style="margin-top: 36px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #6A3A74;">What's included</div>
+      <ul style="list-style: none; margin: 14px 0 0; padding: 0; border-top: 1px solid #E8E0EA;">
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Review question and protocol, with PROSPERO registration</li>
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Search strategies for the major databases</li>
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Screening and data extraction</li>
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Risk-of-bias assessment</li>
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Meta-analysis with heterogeneity and sensitivity analyses</li>
+      </ul>
+      <div style="margin-top: 32px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #6A3A74;">What you receive</div>
+      <p style="margin: 12px 0 0; max-width: 540px; font-size: 17px; line-height: 1.6; color: #3D2A42;">A PRISMA-compliant manuscript with the flow diagram, forest plots and supplementary tables.</p>
+      <a href="#contact" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; min-height: 48px; margin-top: 24px; font-size: 15px; font-weight: 500; color: #6A3A74; border-bottom: 1px solid #6A3A74;">Discuss this service <span aria-hidden="true">→</span></a>
+    </div>
+    <div style="flex: 1 1 480px; min-width: 0;">
+      <img src="./assets/d123028a4d1a3dadff93b3c53aec1258.webp" alt="A forest plot of five studies with a pooled summary estimate" style="width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 2px;">
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 REGISTRATION ============ -->
+<section id="registration" style="background: #FFFFFF; padding: clamp(80px, 9vw, 120px) 0;">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); display: flex; flex-wrap: wrap; flex-direction: row; align-items: center; gap: 56px 96px;">
+    <div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column;">
+      <div style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #6A3A74;">05 / 06</div>
+      <h2 style="margin: 20px 0 0; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: clamp(38px, 4vw, 54px); line-height: 1.04; letter-spacing: -0.01em; color: #2A1230; text-wrap: balance;">Registration &amp; Ethics</h2>
+      <p style="margin: 22px 0 0; max-width: 540px; font-size: 18px; line-height: 1.65; color: #5E4D63; text-wrap: pretty;">We prepare trial and review registrations (CTRI, ClinicalTrials.gov, PROSPERO) and ethics committee submissions to institutional and international standards.</p>
+      <div style="margin-top: 36px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #6A3A74;">What's included</div>
+      <ul style="list-style: none; margin: 14px 0 0; padding: 0; border-top: 1px solid #E8E0EA;">
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Trial registration on CTRI and ClinicalTrials.gov</li>
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Systematic review registration on PROSPERO</li>
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Ethics committee applications and supporting documents</li>
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Participant information sheets and consent forms</li>
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Responses to committee queries</li>
+      </ul>
+      <div style="margin-top: 32px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #6A3A74;">What you receive</div>
+      <p style="margin: 12px 0 0; max-width: 540px; font-size: 17px; line-height: 1.6; color: #3D2A42;">Complete submission packs, prepared for your ethics committee and the registry.</p>
+      <a href="#contact" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; min-height: 48px; margin-top: 24px; font-size: 15px; font-weight: 500; color: #6A3A74; border-bottom: 1px solid #6A3A74;">Discuss this service <span aria-hidden="true">→</span></a>
+    </div>
+    <div style="flex: 1 1 480px; min-width: 0;">
+      <img src="./assets/d21645f8308e0abc67feee943e32a0ca.webp" alt="Officials signing documents at a long conference table" style="width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 2px;">
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 DISSERTATIONS ============ -->
+<section id="dissertations" style="background: #F8F6F8; padding: clamp(80px, 9vw, 120px) 0;">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); display: flex; flex-wrap: wrap; flex-direction: row-reverse; align-items: center; gap: 56px 96px;">
+    <div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column;">
+      <div style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #6A3A74;">06 / 06</div>
+      <h2 style="margin: 20px 0 0; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: clamp(38px, 4vw, 54px); line-height: 1.04; letter-spacing: -0.01em; color: #2A1230; text-wrap: balance;">Dissertations &amp; Thesis Support</h2>
+      <p style="margin: 22px 0 0; max-width: 540px; font-size: 18px; line-height: 1.65; color: #5E4D63; text-wrap: pretty;">We help postgraduate and doctoral candidates with the topic, methods, statistics and formatting. One mentor stays with you from proposal to submission.</p>
+      <div style="margin-top: 36px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #6A3A74;">What's included</div>
+      <ul style="list-style: none; margin: 14px 0 0; padding: 0; border-top: 1px solid #E8E0EA;">
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Topic selection and the research question</li>
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Guidance on structuring and writing the literature review</li>
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Methodology: design, sampling and analysis</li>
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Statistical analysis and interpretation of results</li>
+        <li style="padding: 13px 0; border-bottom: 1px solid #E8E0EA; font-size: 16px; line-height: 1.55; color: #3D2A42;">Editing, proofreading, formatting and referencing (APA, MLA, Chicago and others)</li>
+      </ul>
+      <div style="margin-top: 32px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #6A3A74;">What you receive</div>
+      <p style="margin: 12px 0 0; max-width: 540px; font-size: 17px; line-height: 1.6; color: #3D2A42;">One-on-one mentorship at every chapter, from proposal to final submission.</p>
+      <a href="#contact" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; min-height: 48px; margin-top: 24px; font-size: 15px; font-weight: 500; color: #6A3A74; border-bottom: 1px solid #6A3A74;">Discuss this service <span aria-hidden="true">→</span></a>
+    </div>
+    <div style="flex: 1 1 480px; min-width: 0;">
+      <img src="./assets/c9ccf61164b087854eea9eafc5b2ed0e.webp" alt="Two bound dissertations held up outdoors" style="width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 2px;">
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" style="position: relative; overflow: hidden; background: #1C0B22; color: #F6F1F7; padding: clamp(104px, 12vw, 160px) 0;">
+  <svg class="qs-rings" aria-hidden="true" width="760" height="760" viewBox="0 0 760 760" style="position: absolute; right: -180px; top: 50%; transform: translateY(-50%);">
+    <circle cx="380" cy="380" r="360" fill="none" stroke="#CBB9D2" stroke-opacity="0.10" stroke-width="1"></circle>
+    <circle cx="380" cy="380" r="290" fill="none" stroke="#CBB9D2" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="2 6"></circle>
+    <circle cx="380" cy="380" r="220" fill="none" stroke="#CBB9D2" stroke-opacity="0.18" stroke-width="1"></circle>
+    <circle cx="380" cy="380" r="150" fill="none" stroke="#CBB9D2" stroke-opacity="0.12" stroke-width="1"></circle>
+    <circle cx="380" cy="380" r="5" fill="#CBB9D2" fill-opacity="0.5"></circle>
+  </svg>
+  <div style="position: relative; max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); display: flex; flex-direction: column; align-items: flex-start;">
+    <div style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #CBB9D2;">Start here</div>
+    <h2 style="margin: 28px 0 0; max-width: 820px; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: clamp(56px, 7.4vw, 112px); line-height: 0.96; letter-spacing: -0.012em; color: #F6F1F7; text-wrap: balance;">Bring us the <em style="font-style: italic; font-weight: 500; color: #CBB9D2;">question.</em></h2>
+    <p style="margin: 36px 0 0; max-width: 540px; font-size: 19px; line-height: 1.62; color: #D8CCDC; text-wrap: pretty;">Tell us where your study stands and what you need from it. We'll reply with how we'd approach it and pricing.</p>
+    <a href="mailto:quantisearch@gmail.com" style="display: inline-flex; align-items: center; min-height: 54px; margin-top: 48px; padding: 0 30px; background: #CBB9D2; color: #1C0B22; border-radius: 3px; font-size: 15px; font-weight: 500;">Start a conversation</a>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; margin-top: 28px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 14px; color: #A592AD;">
+      <a href="mailto:quantisearch@gmail.com" style="padding: 10px 0;">quantisearch@gmail.com</a>
+      <span aria-hidden="true">·</span>
+      <a href="tel:+918668304792" style="padding: 10px 0;">+91 86683 04792</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer style="background: #FFFFFF; color: #6B5A70; padding: 72px 0 40px;">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); display: flex; flex-direction: column;">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 48px 72px;">
+      <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 22px;">
+        <img src="./assets/0c8bb8d179f5d6b389a5eb648ea7d2ed.png" alt="QuantiSearch — Research Refined" style="height: 54px; width: auto; align-self: flex-start;">
+        <p style="margin: 0; max-width: 440px; font-size: 15px; line-height: 1.6; color: #3D2A42;">A clinical research consultancy based in Navi Mumbai, India.</p>
+        <p style="margin: 0; max-width: 440px; font-size: 14px; line-height: 1.7;">Shop no 1, Mhatre Apartment, Plot no 124–126,<br>Sector 36, Seawoods West, Navi Mumbai,<br>Maharashtra 400706</p>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 40px 72px;">
+        <nav aria-label="Footer" style="display: flex; flex-direction: column; gap: 4px; font-size: 15px; color: #3D2A42;">
+          <span style="margin-bottom: 8px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #6A3A74;">Site</span>
+          <a href="Services.dc.html" style="padding: 6px 0;">Services</a>
+          <a href="About.dc.html" style="padding: 6px 0;">About</a>
+          <a href="Main.dc.html" style="padding: 6px 0;">Approach</a>
+          <a href="Main.dc.html" style="padding: 6px 0;">Team</a>
+          <a href="#contact" style="padding: 6px 0;">Contact</a>
+        </nav>
+        <div style="display: flex; flex-direction: column; gap: 4px; font-size: 15px; color: #3D2A42;">
+          <span style="margin-bottom: 8px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #6A3A74;">Contact</span>
+          <a href="mailto:quantisearch@gmail.com" style="padding: 6px 0;">quantisearch@gmail.com</a>
+          <a href="tel:+918668304792" style="padding: 6px 0;">+91 86683 04792</a>
+        </div>
+      </div>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; margin-top: 64px; padding-top: 24px; border-top: 1px solid #E8E0EA; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.06em;">
+      <span>© 2026 QuantiSearch</span>
+      <span>Research Refined.</span>
+    </div>
+  </div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#CBB9D2","options":["#CBB9D2","#E4D7E8","#B48FC0"],"section":"Brand"},"showCaptions":{"editor":"boolean","default":true,"section":"Imagery"},"$preview":{"width":1440,"height":9000}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      accent: this.props.accent ?? '#CBB9D2',
+      showCaptions: this.props.showCaptions ?? true
+    };
+  }
+}
+</script>
+</body>
+</html>

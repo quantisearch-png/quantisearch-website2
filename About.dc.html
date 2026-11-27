@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>About us — QuantiSearch</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500&amp;family=Mrs+Saint+Delafield&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F8F6F8;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+a:hover{color:inherit;opacity:0.78}
+@media (max-width: 760px){.qs-rings{display:none}}
+</style>
+</helmet>
+
+<div style="font-family: 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif; color: #3D2A42; background: #F8F6F8; min-height: 100%;">
+
+<!-- ============ NAV STRIP ============ -->
+<div id="top" style="background: #FFFFFF; border-bottom: 1px solid #E8E0EA;">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px);">
+    <nav aria-label="Primary" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; padding: 22px 0;">
+      <a href="Main.dc.html" aria-label="QuantiSearch home" style="display: flex;">
+        <img src="./assets/0c8bb8d179f5d6b389a5eb648ea7d2ed.png" alt="QuantiSearch — Research Refined" style="height: 48px; width: auto;">
+      </a>
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 36px; font-size: 15px; color: #3D2A42;">
+        <a href="Services.dc.html" style="padding: 12px 0;">Services</a>
+        <a href="About.dc.html" aria-current="page" style="padding: 12px 0; font-weight: 500; color: #2A1230; box-shadow: inset 0 -1px 0 #2A1230;">About</a>
+        <a href="Main.dc.html" style="padding: 12px 0;">Approach</a>
+        <a href="Main.dc.html" style="padding: 12px 0;">Team</a>
+        <a href="#contact" style="padding: 12px 0;">Contact</a>
+        <a href="#contact" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; background: #2A1230; border-radius: 3px; color: #FFFFFF; font-weight: 500;">Discuss your study</a>
+      </div>
+    </nav>
+  </div>
+</div>
+
+<!-- ============ 1 · HERO ============ -->
+<header style="position: relative; overflow: hidden; background-color: #1C0B22; background-image: linear-gradient(rgba(203, 185, 210, 0.055) 1px, transparent 1px), linear-gradient(90deg, rgba(203, 185, 210, 0.055) 1px, transparent 1px); background-size: 80px 80px; color: #F6F1F7;">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px);">
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 56px 88px; padding: 80px 0 104px;">
+      <div style="flex: 1.2 1 480px; min-width: 0; display: flex; flex-direction: column;">
+        <div style="display: flex; align-items: center; gap: 16px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #CBB9D2;">
+          <span style="display: block; width: 36px; height: 1px; background: #CBB9D2;"></span>
+          <span>About us</span>
+        </div>
+        <h1 style="margin: 28px 0 0; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: clamp(52px, 6.6vw, 96px); line-height: 0.98; letter-spacing: -0.012em; color: #F6F1F7; text-wrap: balance;">We started as <em style="font-style: italic; font-weight: 500; color: #CBB9D2;">an email address.</em></h1>
+        <p style="margin: 36px 0 0; max-width: 520px; font-size: 19px; line-height: 1.62; color: #D8CCDC; text-wrap: pretty;">In 2023, QuantiSearch was one inbox and a list of researchers to write to. Three years on, we have an office in Navi Mumbai, more than 100 clients and over 100 published papers behind us.</p>
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; margin-top: 48px;">
+          <a href="#story" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; background: #CBB9D2; color: #1C0B22; border-radius: 3px; font-size: 15px; font-weight: 500;">Read our story</a>
+          <a href="#contact" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; font-size: 15px; font-weight: 500; color: #F6F1F7; border-bottom: 1px solid rgba(246, 241, 247, 0.35);">Discuss your study <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <figure style="flex: 1 1 380px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 16px; max-width: 500px;">
+        <img src="./assets/9fd981c36f342fcccc935884b11c1238.webp" alt="The QuantiSearch team outside the new office in Navi Mumbai on opening day" style="width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 2px;">
+        <sc-if value="{{showCaptions}}" hint-placeholder-val="{{ true }}">
+          <figcaption style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.04em; color: #A592AD;">Opening day, Seawoods, 2026.</figcaption>
+        </sc-if>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<!-- ============ 2 · OUR STORY ============ -->
+<section id="story" style="background: #F8F6F8; padding: clamp(88px, 10vw, 136px) 0;">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); display: flex; flex-wrap: wrap; gap: 56px 96px;">
+    <div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column;">
+      <div style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #6A3A74;">Our story</div>
+      <h2 style="margin: 24px 0 0; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: clamp(44px, 5vw, 68px); line-height: 1.02; letter-spacing: -0.01em; color: #2A1230; text-wrap: balance;">How one inbox became QuantiSearch.</h2>
+    </div>
+
+    <div style="flex: 1.6 1 560px; min-width: 0; display: flex; flex-direction: column;">
+      <ol style="list-style: none; margin: 0; padding: 0 0 0 40px; border-left: 1px solid #CDBBD6; display: flex; flex-direction: column; gap: 56px;">
+        <li style="position: relative; display: flex; flex-direction: column; gap: 10px;">
+          <span aria-hidden="true" style="position: absolute; left: -46px; top: 4px; width: 11px; height: 11px; border-radius: 50%; background: #6A3A74; box-shadow: 0 0 0 5px #F8F6F8;"></span>
+          <span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; letter-spacing: 0.1em; color: #6A3A74;">2023</span>
+          <h3 style="margin: 0; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: 32px; line-height: 1.1; color: #2A1230;">The first email</h3>
+          <p style="margin: 0; max-width: 620px; font-size: 17px; line-height: 1.68; color: #5E4D63; text-wrap: pretty;">Dr. Harshal Tandel had just finished his MPH in Epidemiology. He set up quantisearch@gmail.com and began writing to firms and researchers, offering help with biostatistics and medical writing.</p>
+        </li>
+        <li style="position: relative; display: flex; flex-direction: column; gap: 10px;">
+          <span aria-hidden="true" style="position: absolute; left: -46px; top: 4px; width: 11px; height: 11px; border-radius: 50%; background: #6A3A74; box-shadow: 0 0 0 5px #F8F6F8;"></span>
+          <span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; letter-spacing: 0.1em; color: #6A3A74;">2023</span>
+          <h3 style="margin: 0; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: 32px; line-height: 1.1; color: #2A1230;">The first reply</h3>
+          <p style="margin: 0; max-width: 620px; font-size: 17px; line-height: 1.68; color: #5E4D63; text-wrap: pretty;">A few weeks later, a leading dental researcher in India wrote back. His biostatistician had fallen ill partway through a systematic review, and he remembered our email. We took the review on and saw it through. That was our first project.</p>
+        </li>
+        <li style="position: relative; display: flex; flex-direction: column; gap: 10px;">
+          <span aria-hidden="true" style="position: absolute; left: -46px; top: 4px; width: 11px; height: 11px; border-radius: 50%; background: #6A3A74; box-shadow: 0 0 0 5px #F8F6F8;"></span>
+          <span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; letter-spacing: 0.1em; color: #6A3A74;">2024</span>
+          <h3 style="margin: 0; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: 32px; line-height: 1.1; color: #2A1230;">The first pharmaceutical brief</h3>
+          <p style="margin: 0; max-width: 620px; font-size: 17px; line-height: 1.68; color: #5E4D63; text-wrap: pretty;">A pharmaceutical company was preparing to launch a hair-regrowth device based on low-level laser therapy (LLLT). They asked us to review the evidence and tell them whether the technology works. It was our first work for industry, and the kind of question we like best: does the evidence hold up?</p>
+        </li>
+        <li style="position: relative; display: flex; flex-direction: column; gap: 10px;">
+          <span aria-hidden="true" style="position: absolute; left: -46px; top: 4px; width: 11px; height: 11px; border-radius: 50%; background: #2A1230; box-shadow: 0 0 0 5px #F8F6F8, 0 0 0 6px #6A3A74;"></span>
+          <span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; letter-spacing: 0.1em; color: #6A3A74;">2026</span>
+          <h3 style="margin: 0; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: 32px; line-height: 1.1; color: #2A1230;">An office of our own</h3>
+          <p style="margin: 0; max-width: 620px; font-size: 17px; line-height: 1.68; color: #5E4D63; text-wrap: pretty;">We opened our office in Navi Mumbai. By now we have worked with more than 100 clients, including three pharmaceutical companies, and contributed to more than 100 published papers.</p>
+          <img src="./assets/e4cafa5c2d7ea70137fefd9b71e274f6.webp" alt="The QuantiSearch shopfront in Navi Mumbai" style="margin-top: 18px; width: 100%; max-width: 620px; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 2px;">
+        </li>
+      </ol>
+      <p style="margin: 56px 0 0; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-style: italic; font-weight: 500; font-size: clamp(26px, 2.6vw, 34px); line-height: 1.25; color: #6A3A74;">We still answer from the same email address.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3 · THE NAME + NUMBERS ============ -->
+<section style="background: #FCFCFC; padding: clamp(88px, 10vw, 136px) 0;">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); display: flex; flex-direction: column;">
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 48px 88px;">
+      <div style="flex: 1.25 1 520px; min-width: 0;">
+        <video src="./assets/474d05ff44163367b5323afc9a703998.mp4" poster="./assets/066d4b992745332ddfc5f08b4b630d28.webp" autoPlay="{{ true }}" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" preload="auto" ref="{{ loopVideoRef }}" aria-hidden="true" style="width: 100%; height: auto; aspect-ratio: 880 / 586; object-fit: cover; background: #FCFCFC;"></video>
+      </div>
+      <div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column;">
+        <div style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #6A3A74;">The name</div>
+        <h2 style="margin: 24px 0 0; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: clamp(40px, 4.4vw, 60px); line-height: 1.04; letter-spacing: -0.01em; color: #2A1230; text-wrap: balance;">Quanti, for the numbers. <em style="font-style: italic; font-weight: 500; color: #6A3A74;">Search, for the research.</em></h2>
+        <p style="margin: 24px 0 0; max-width: 480px; font-size: 18px; line-height: 1.65; color: #5E4D63; text-wrap: pretty;">We wanted one name that covered both halves of the work: making sense of the data, and finding out what it means. So we joined them.</p>
+        <p style="margin: 20px 0 0; max-width: 480px; font-size: 16px; line-height: 1.65; color: #6B5A70; text-wrap: pretty;">The mark is a magnifying glass over a gear, with circuit lines running through it. Close reading, sound method and data, in one shape.</p>
+      </div>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); column-gap: 32px; margin-top: 88px;">
+      <div style="display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 24px; padding: 32px 0; border-top: 1px solid #2A1230;">
+        <span style="font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: 88px; line-height: 0.9; color: #6A3A74;">2023</span>
+        <span style="font-size: 16px; line-height: 1.5; color: #5E4D63;">Founded</span>
+      </div>
+      <div style="display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 24px; padding: 32px 0; border-top: 1px solid #2A1230;">
+        <span style="font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: 88px; line-height: 0.9; color: #6A3A74;">100+</span>
+        <span style="font-size: 16px; line-height: 1.5; color: #5E4D63;">Published papers</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4 · HOW WE WORK ============ -->
+<section style="background: #2A1230; color: #F6F1F7; padding: clamp(88px, 10vw, 136px) 0;">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); display: flex; flex-direction: column;">
+    <div style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #CBB9D2;">How we work</div>
+    <h2 style="margin: 24px 0 0; max-width: 760px; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: clamp(44px, 5vw, 68px); line-height: 1.02; letter-spacing: -0.01em; color: #F6F1F7; text-wrap: balance;">Three things we hold ourselves to.</h2>
+    <ol style="list-style: none; margin: 64px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 48px 40px;">
+      <li style="display: flex; flex-direction: column; gap: 14px; padding-top: 28px; border-top: 1px solid rgba(203, 185, 210, 0.25);">
+        <span style="font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-style: italic; font-weight: 500; font-size: 42px; line-height: 1; color: #CBB9D2;">01</span>
+        <h3 style="margin: 0; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: 30px; line-height: 1.1; color: #F6F1F7;">Clean work, every time.</h3>
+        <p style="margin: 0; font-size: 17px; line-height: 1.65; color: #D8CCDC; text-wrap: pretty;">Every table, dataset and draft is checked before it reaches you. Honestly, we don't sleep well when we haven't done our best.</p>
+      </li>
+      <li style="display: flex; flex-direction: column; gap: 14px; padding-top: 28px; border-top: 1px solid rgba(203, 185, 210, 0.25);">
+        <span style="font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-style: italic; font-weight: 500; font-size: 42px; line-height: 1; color: #CBB9D2;">02</span>
+        <h3 style="margin: 0; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: 30px; line-height: 1.1; color: #F6F1F7;">We take responsibility.</h3>
+        <p style="margin: 0; font-size: 17px; line-height: 1.65; color: #D8CCDC; text-wrap: pretty;">If something we delivered needs fixing, we fix it. No back-and-forth about whose error it was.</p>
+      </li>
+      <li style="display: flex; flex-direction: column; gap: 14px; padding-top: 28px; border-top: 1px solid rgba(203, 185, 210, 0.25);">
+        <span style="font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-style: italic; font-weight: 500; font-size: 42px; line-height: 1; color: #CBB9D2;">03</span>
+        <h3 style="margin: 0; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: 30px; line-height: 1.1; color: #F6F1F7;">We stay until it's published.</h3>
+        <p style="margin: 0; font-size: 17px; line-height: 1.65; color: #D8CCDC; text-wrap: pretty;">Reviewers ask for changes. Journals ask for reformatting. We keep working on your paper with you, round after round, until it's published. No extra costs.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ 5 · WHO WE WORK WITH ============ -->
+<section style="background: #F8F6F8; padding: clamp(88px, 10vw, 136px) 0;">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); display: flex; flex-direction: column;">
+    <div style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #6A3A74;">Who we work with</div>
+    <h2 style="margin: 24px 0 0; max-width: 820px; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: clamp(44px, 5vw, 68px); line-height: 1.02; letter-spacing: -0.01em; color: #2A1230; text-wrap: balance;">Clinicians, institutions, industry and students.</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 40px 32px; margin-top: 64px;">
+      <div style="display: flex; flex-direction: column; gap: 12px; padding-top: 24px; border-top: 1px solid #2A1230;">
+        <h3 style="margin: 0; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: 28px; line-height: 1.1; color: #2A1230;">Clinicians</h3>
+        <p style="margin: 0; font-size: 16px; line-height: 1.65; color: #5E4D63;">Doctors and dentists with a research question and too little time to run the numbers.</p>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 12px; padding-top: 24px; border-top: 1px solid #2A1230;">
+        <h3 style="margin: 0; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: 28px; line-height: 1.1; color: #2A1230;">Institutions</h3>
+        <p style="margin: 0; font-size: 16px; line-height: 1.65; color: #5E4D63;">Departments and hospitals that need a dependable research partner for their studies.</p>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 12px; padding-top: 24px; border-top: 1px solid #2A1230;">
+        <h3 style="margin: 0; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: 28px; line-height: 1.1; color: #2A1230;">Pharmaceutical companies</h3>
+        <p style="margin: 0; font-size: 16px; line-height: 1.65; color: #5E4D63;">Evidence reviews and analyses that inform product and research decisions.</p>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 12px; padding-top: 24px; border-top: 1px solid #2A1230;">
+        <h3 style="margin: 0; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: 28px; line-height: 1.1; color: #2A1230;">Students</h3>
+        <p style="margin: 0; font-size: 16px; line-height: 1.65; color: #5E4D63;">Postgraduate and doctoral candidates. We're student-friendly and keep our fees fair: the best work we can do for what you pay.</p>
+      </div>
+    </div>
+    <p style="margin: 64px 0 0; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-style: italic; font-weight: 500; font-size: clamp(26px, 2.6vw, 34px); line-height: 1.25; color: #6A3A74;">Whoever you are, you get the same standard of work.</p>
+  </div>
+</section>
+
+<!-- ============ 6 · FOUNDER'S NOTE ============ -->
+<section style="background: #1C0B22; color: #F6F1F7; padding: clamp(88px, 10vw, 136px) 0;">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); display: flex; flex-wrap: wrap; align-items: center; gap: 48px 96px;">
+    <img src="./assets/fb4a689167192e2d469f6c90a0e6e018.webp" alt="Dr. Harshal Tandel, founder of QuantiSearch" style="flex: 0 1 380px; width: 100%; max-width: 380px; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 2px;">
+    <div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column;">
+      <div style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #CBB9D2;">A note from our founder</div>
+      <blockquote style="margin: 32px 0 0; padding: 0;">
+        <p style="margin: 0; max-width: 640px; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 500; font-size: clamp(28px, 3vw, 40px); line-height: 1.3; color: #F6F1F7; text-wrap: pretty;">QuantiSearch is built on a simple belief: research should be accessible. An idea is only as good as the paper it is written on. Bringing it to life is what makes it valuable, and that is exactly what we specialise in.</p>
+      </blockquote>
+      <div style="display: flex; flex-direction: column; gap: 6px; margin-top: 40px;">
+        <span style="font-family: 'Mrs Saint Delafield', 'Snell Roundhand', 'Segoe Script', cursive; font-size: clamp(52px, 5vw, 68px); line-height: 1; color: #CBB9D2;">Dr. Harshal Tandel</span>
+        <span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #A592AD;">Founder &amp; Director</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6b · SELECTED WORK ============ -->
+<section style="background: #F8F6F8; padding: clamp(88px, 10vw, 136px) 0;">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); display: flex; flex-direction: column;">
+    <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 88px;">
+      <div style="flex: 1 1 520px; min-width: 0;">
+        <div style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #6A3A74;">Selected work</div>
+        <h2 style="margin: 24px 0 0; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: clamp(44px, 5vw, 68px); line-height: 1.02; letter-spacing: -0.01em; color: #2A1230; text-wrap: balance;">On the record.</h2>
+      </div>
+      <p style="flex: 1 1 360px; min-width: 0; margin: 0; max-width: 440px; font-size: 18px; line-height: 1.65; color: #5E4D63; text-wrap: pretty;">A few of the papers we've worked on. Each one links to its DOI, so you can read it for yourself.</p>
+    </div>
+    <ol style="list-style: none; margin: 56px 0 0; padding: 0; border-bottom: 1px solid #DCCFE0;">
+      <li style="display: grid; grid-template-columns: 88px minmax(0, 1fr) auto; align-items: baseline; gap: 12px 28px; padding: 28px 0; border-top: 1px solid #DCCFE0;">
+        <span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; color: #6A3A74;">[Year]</span>
+        <div style="display: flex; flex-direction: column; gap: 6px; min-width: 0;">
+          <span style="font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.2; color: #2A1230;">[Paper title]</span>
+          <span style="font-size: 15px; color: #6B5A70;">[Journal] · [Study type] · [Our role]</span>
+        </div>
+        <a href="#" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 14px; font-weight: 500; color: #6A3A74;">DOI <span aria-hidden="true">↗</span></a>
+      </li>
+      <li style="display: grid; grid-template-columns: 88px minmax(0, 1fr) auto; align-items: baseline; gap: 12px 28px; padding: 28px 0; border-top: 1px solid #DCCFE0;">
+        <span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; color: #6A3A74;">[Year]</span>
+        <div style="display: flex; flex-direction: column; gap: 6px; min-width: 0;">
+          <span style="font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.2; color: #2A1230;">[Paper title]</span>
+          <span style="font-size: 15px; color: #6B5A70;">[Journal] · [Study type] · [Our role]</span>
+        </div>
+        <a href="#" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 14px; font-weight: 500; color: #6A3A74;">DOI <span aria-hidden="true">↗</span></a>
+      </li>
+      <li style="display: grid; grid-template-columns: 88px minmax(0, 1fr) auto; align-items: baseline; gap: 12px 28px; padding: 28px 0; border-top: 1px solid #DCCFE0;">
+        <span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; color: #6A3A74;">[Year]</span>
+        <div style="display: flex; flex-direction: column; gap: 6px; min-width: 0;">
+          <span style="font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.2; color: #2A1230;">[Paper title]</span>
+          <span style="font-size: 15px; color: #6B5A70;">[Journal] · [Study type] · [Our role]</span>
+        </div>
+        <a href="#" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 14px; font-weight: 500; color: #6A3A74;">DOI <span aria-hidden="true">↗</span></a>
+      </li>
+      <li style="display: grid; grid-template-columns: 88px minmax(0, 1fr) auto; align-items: baseline; gap: 12px 28px; padding: 28px 0; border-top: 1px solid #DCCFE0;">
+        <span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; color: #6A3A74;">[Year]</span>
+        <div style="display: flex; flex-direction: column; gap: 6px; min-width: 0;">
+          <span style="font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.2; color: #2A1230;">[Paper title]</span>
+          <span style="font-size: 15px; color: #6B5A70;">[Journal] · [Study type] · [Our role]</span>
+        </div>
+        <a href="#" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 14px; font-weight: 500; color: #6A3A74;">DOI <span aria-hidden="true">↗</span></a>
+      </li>
+    </ol>
+    <a href="#" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; min-height: 48px; margin-top: 28px; font-size: 15px; font-weight: 500; color: #6A3A74; border-bottom: 1px solid #6A3A74;">Full list on ORCID [link] <span aria-hidden="true">↗</span></a>
+  </div>
+</section>
+
+<!-- ============ 7 · THE OFFICE ============ -->
+<section style="background: #FFFFFF; padding: clamp(88px, 10vw, 136px) 0;">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); display: flex; flex-wrap: wrap; align-items: center; gap: 56px 88px;">
+    <div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column;">
+      <div style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #6A3A74;">The office</div>
+      <h2 style="margin: 24px 0 0; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: clamp(44px, 5vw, 68px); line-height: 1.02; letter-spacing: -0.01em; color: #2A1230; text-wrap: balance;">Come and find us in Navi Mumbai.</h2>
+      <p style="margin: 24px 0 0; max-width: 460px; font-size: 18px; line-height: 1.65; color: #5E4D63; text-wrap: pretty;">Since 2026, QuantiSearch has had a home in Navi Mumbai. Drop by to talk through your study in person, or call ahead and we'll set a time.</p>
+      <div style="display: flex; flex-direction: column; margin-top: 36px; border-top: 1px solid #E8E0EA;">
+        <div style="display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 16px; padding: 18px 0; border-bottom: 1px solid #E8E0EA;">
+          <span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #6A3A74; padding-top: 3px;">Address</span>
+          <span style="font-size: 16px; line-height: 1.6; color: #3D2A42;">Shop no 1, Mhatre Apartment, Plot no 124–126, Sector 36, Seawoods West, Navi Mumbai, Maharashtra 400706</span>
+        </div>
+        <div style="display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 16px; padding: 18px 0; border-bottom: 1px solid #E8E0EA;">
+          <span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #6A3A74; padding-top: 3px;">Hours</span>
+          <span style="font-size: 16px; line-height: 1.6; color: #3D2A42;">10:00 AM to 7:00 PM</span>
+        </div>
+      </div>
+      <a href="https://share.google/BsKTSnfKeOZixxQVd" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; min-height: 48px; margin-top: 24px; font-size: 15px; font-weight: 500; color: #6A3A74; border-bottom: 1px solid #6A3A74;">Get directions <span aria-hidden="true">→</span></a>
+    </div>
+    <div style="flex: 1.5 1 520px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px;">
+      <img src="./assets/6943c827b537c1dcd8509cde2c0a4661.webp" alt="Inside the QuantiSearch office: white walls, linear lights and workstations" style="width: 100%; height: 520px; object-fit: cover; border-radius: 2px;">
+      <img src="./assets/1802c8cbf9add09d3a77c149ad7135db.webp" alt="A team member working at a desk in the QuantiSearch office" style="width: 100%; height: 520px; object-fit: cover; object-position: 62% center; border-radius: 2px;">
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8 · CONTACT ============ -->
+<section id="contact" style="position: relative; overflow: hidden; background: #1C0B22; color: #F6F1F7; padding: clamp(104px, 12vw, 160px) 0;">
+  <svg class="qs-rings" aria-hidden="true" width="760" height="760" viewBox="0 0 760 760" style="position: absolute; right: -180px; top: 50%; transform: translateY(-50%);">
+    <circle cx="380" cy="380" r="360" fill="none" stroke="#CBB9D2" stroke-opacity="0.10" stroke-width="1"></circle>
+    <circle cx="380" cy="380" r="290" fill="none" stroke="#CBB9D2" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="2 6"></circle>
+    <circle cx="380" cy="380" r="220" fill="none" stroke="#CBB9D2" stroke-opacity="0.18" stroke-width="1"></circle>
+    <circle cx="380" cy="380" r="150" fill="none" stroke="#CBB9D2" stroke-opacity="0.12" stroke-width="1"></circle>
+    <circle cx="380" cy="380" r="5" fill="#CBB9D2" fill-opacity="0.5"></circle>
+  </svg>
+  <div style="position: relative; max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); display: flex; flex-direction: column; align-items: flex-start;">
+    <div style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #CBB9D2;">Start here</div>
+    <h2 style="margin: 28px 0 0; max-width: 820px; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: clamp(56px, 7.4vw, 112px); line-height: 0.96; letter-spacing: -0.012em; color: #F6F1F7; text-wrap: balance;">Bring us the <em style="font-style: italic; font-weight: 500; color: #CBB9D2;">question.</em></h2>
+    <p style="margin: 36px 0 0; max-width: 540px; font-size: 19px; line-height: 1.62; color: #D8CCDC; text-wrap: pretty;">Tell us where your study stands and what you need from it. We'll reply with how we'd approach it and pricing.</p>
+    <a href="mailto:quantisearch@gmail.com" style="display: inline-flex; align-items: center; min-height: 54px; margin-top: 48px; padding: 0 30px; background: #CBB9D2; color: #1C0B22; border-radius: 3px; font-size: 15px; font-weight: 500;">Start a conversation</a>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; margin-top: 28px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 14px; color: #A592AD;">
+      <a href="mailto:quantisearch@gmail.com" style="padding: 10px 0;">quantisearch@gmail.com</a>
+      <span aria-hidden="true">·</span>
+      <a href="tel:+918668304792" style="padding: 10px 0;">+91 86683 04792</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer style="background: #FFFFFF; color: #6B5A70; padding: 72px 0 40px;">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); display: flex; flex-direction: column;">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 48px 72px;">
+      <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 22px;">
+        <img src="./assets/0c8bb8d179f5d6b389a5eb648ea7d2ed.png" alt="QuantiSearch — Research Refined" style="height: 54px; width: auto; align-self: flex-start;">
+        <p style="margin: 0; max-width: 440px; font-size: 15px; line-height: 1.6; color: #3D2A42;">A clinical research consultancy based in Navi Mumbai, India.</p>
+        <p style="margin: 0; max-width: 440px; font-size: 14px; line-height: 1.7;">Shop no 1, Mhatre Apartment, Plot no 124–126,<br>Sector 36, Seawoods West, Navi Mumbai,<br>Maharashtra 400706</p>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 40px 72px;">
+        <nav aria-label="Footer" style="display: flex; flex-direction: column; gap: 4px; font-size: 15px; color: #3D2A42;">
+          <span style="margin-bottom: 8px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #6A3A74;">Site</span>
+          <a href="Services.dc.html" style="padding: 6px 0;">Services</a>
+          <a href="About.dc.html" style="padding: 6px 0;">About</a>
+          <a href="Main.dc.html" style="padding: 6px 0;">Approach</a>
+          <a href="Main.dc.html" style="padding: 6px 0;">Team</a>
+          <a href="#contact" style="padding: 6px 0;">Contact</a>
+        </nav>
+        <div style="display: flex; flex-direction: column; gap: 4px; font-size: 15px; color: #3D2A42;">
+          <span style="margin-bottom: 8px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #6A3A74;">Contact</span>
+          <a href="mailto:quantisearch@gmail.com" style="padding: 6px 0;">quantisearch@gmail.com</a>
+          <a href="tel:+918668304792" style="padding: 6px 0;">+91 86683 04792</a>
+        </div>
+      </div>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; margin-top: 64px; padding-top: 24px; border-top: 1px solid #E8E0EA; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.06em;">
+      <span>© 2026 QuantiSearch</span>
+      <span>Research Refined.</span>
+    </div>
+  </div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#CBB9D2","options":["#CBB9D2","#E4D7E8","#B48FC0"],"section":"Brand"},"showCaptions":{"editor":"boolean","default":true,"section":"Imagery"},"$preview":{"width":1440,"height":9400}}'>
+class Component extends DCLogic {
+  loopVideoRef(el) {
+    if (!el) return;
+    el.muted = true;
+    el.defaultMuted = true;
+    el.loop = true;
+    el.playsInline = true;
+    el.setAttribute('muted', '');
+    el.setAttribute('playsinline', '');
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce) { el.pause(); return; }
+    var p = el.play();
+    if (p && p.catch) p.catch(function () {});
+  }
+  renderVals() {
+    return {
+      accent: this.props.accent ?? '#CBB9D2',
+      showCaptions: this.props.showCaptions ?? true,
+      loopVideoRef: this.loopVideoRef
+    };
+  }
+}
+</script>
+</body>
+</html>
